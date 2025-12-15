@@ -1,6 +1,6 @@
 section {
   width: 100%;
-  background-image: url('../../../public/assets/img/3_section_our_menu/JPG/section_our_menu_bg.jpg');
+  background-image: url('../../../../public/assets/img/3_section_our_menu/JPG/section_our_menu_bg.jpg');
   display: flex;
   align-items: center;
   justify-content: center;
@@ -8,7 +8,7 @@ section {
 }
 
 #content-width {
-  width: 350px;
+  width: 380px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -38,4 +38,12 @@ section {
   flex-direction: row-reverse;
   gap: 32px;
   margin-bottom: 40px;
+}
+
+img{
+  width: 180px;
+}
+
+th{
+  text-align: start;
 }

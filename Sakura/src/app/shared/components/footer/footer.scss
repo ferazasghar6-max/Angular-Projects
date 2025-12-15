@@ -1,6 +1,6 @@
 footer {
-    height: 10dvh;
-  background-color: #1B1D28;
+  height: 10dvh;
+  background-color: #1b1d28;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -11,9 +11,12 @@ footer {
       color: white;
       text-decoration: none;
 
-      &:hover{
+      &:hover {
         color: red;
       }
+    }
+    > img {
+      width: 300px;
     }
   }
 }

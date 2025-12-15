@@ -29,12 +29,20 @@ a {
 }
 
 .phone-btn {
-  height: fit-content;
-  padding: 6px;
+  height: 30px;
+  padding: 4px;
   background-color: darkred;
   border: 1px solid white;
   border-radius: 8px;
-  text-align: center;
+  align-items: center;
+  
+
+  >img{
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+  }
+
   &:hover {
     filter: drop-shadow(5px 5px 5px black);
   }
